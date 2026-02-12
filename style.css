@@ -1,0 +1,289 @@
+/*********************************
+        STYLE GENREIQUE
+**********************************/
+*{
+    margin: 0%;
+}
+body {
+    font-family : Arial, Helvetica, sans-serif;
+    font-size : 15px;
+    background-color : #fff;
+    color : #000;
+}
+
+/*********************************
+            HEADER
+**********************************/
+header{
+    background-color : #000;
+    width: 100%;
+    height: 300px;
+    line-height: 300px;
+    background-image: url(img/dinosaure-1.jpg);
+    text-align: center;
+    background-repeat: no-repeat;
+    border-bottom: 1px solid grey;
+    
+}
+header h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size : 60px;
+    text-shadow: 0px 0px 15px #fff;
+    transition:font-size 200ms ;
+}
+/*********************************
+             NAV
+**********************************/
+nav{
+    width: 100%;
+    background-color: #222;
+    height: 60px;
+    text-align: right;
+}
+
+nav ul{
+    margin-right: 45px;
+}
+
+nav li{
+    display: inline-block;
+    list-style: none;
+    padding: 20px 20px 20px;
+
+}
+nav a{
+    text-decoration : none;
+    text-transform : uppercase;
+    color : #fff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 19px;
+    letter-spacing: 1px;
+
+}
+nav a:hover, .active{
+    color: yellow;
+    border-top : 4px solid orange;
+    border-bottom : 4px solid orange;
+}
+nav input[type="checkbox"], .nav-mobile{
+    display : none ;
+}
+nav input[type="checkbox"]:checked~ul{
+    display: block;
+}
+
+
+
+
+/*********************************
+             SECTION
+**********************************/
+section{
+    width: 100%;
+    margin-bottom: 15px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+section h1{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: #f60;
+}
+.impaire{
+    background-color:#f0f0f0;
+    transition:  background-color 2s;
+}
+.impaire:hover{
+    background-color:#fff;
+    transition:  background-color 2s;
+}
+.paire{
+    background-color:#fff;
+    transition:  background-color 2s;
+}
+.paire:hover{
+    background-color:#f0f0f0;
+    transition:  background-color 2s;
+}
+/*********************************
+            ARTICLE
+**********************************/
+article{
+    display: inline-block;
+    width: 25%;
+    border: 2px solid #fc0;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin: 30px;
+    padding-top: 10px;
+    box-shadow: 4px 4px 12px grey;
+}
+article:hover{
+    position: relative;
+    left: 4px;
+    top: 4px;
+    border: 2px solid #f60;
+    box-shadow: 4px 4px 12px #fc0;
+    background-color: #f0f0f0;
+    transition: background-color 6s, box-shadow 5s, border 3s, position 4s;
+
+}
+
+figcaption{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+.img{
+    width: 100%;
+    padding-top: 5px;
+}
+.desc{
+    padding: 6px;
+
+}
+.acces{
+    background-color: #fc0;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+}
+.lien_acces{
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    color: #f60;
+}
+.lien_acces:hover{
+    color: red;
+    transition : color 0.2s ease-in-out;
+}
+
+/*********************************
+             .CONTENT
+**********************************/
+.content{
+    max-width: 800px;
+    margin: auto;
+}
+.ere-dinosaures{
+    width: 100%;
+    border-radius: 50%;
+}
+.gauche{
+    width: 25%;
+    float: left;
+    margin-right: 5%;
+}
+.droite{
+    width: 60%;
+    float: left;
+
+}
+.content::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+/*********************************
+             FOOTER
+**********************************/
+footer{
+    width: 100%;
+    background-color: #666;
+    height: 70px;
+    line-height: 70px;
+    color: #ccc;
+    text-align: center;
+    border: 2px solid orange;
+}
+/*********************************
+             MEDIA QUERY 1
+**********************************/
+@media screen and (min-width : 901px) and (max-width :1200px){
+    /******HEADER********/
+    header h1 {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size : 50px;
+        text-shadow: 0px 0px 15px #fff;
+    }
+}
+
+/*********************************
+             MEDIAS QUERY 2
+**********************************/
+
+@media screen and (max-width :900px){
+    /********HEADER**********/
+    header h1 {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size : 200%;
+        text-shadow: 0px 0px 15px #000;
+        color: #fff;
+    }
+    /********NAV**********/
+    nav{
+        text-align: center;
+    }
+    nav ul{
+        display: none;
+    }
+    .nav-mobile{
+        display: block;
+        color: #fff;
+        font-size: 40px;
+        cursor: pointer;
+    }
+    nav li{
+        background-color: #8B0149;
+        width: 100%;
+        border-bottom: 1px solid #000;
+        position: relative;
+        margin-left: 0%;
+        box-shadow: 5px 5px 10px #000;
+
+    }
+    nav li:hover{
+        background-color: #fc0185;
+        transition: background-color 2s;
+
+    }
+    /********.content**********/
+    .content{
+        width: 100%;
+        margin: 0px;
+    }
+/********SECTION**********/
+    section h1{
+        font-size: 18px;
+        
+    }
+    /********ARTICLE**********/
+    article{
+        display: inline-block;
+        width: 80%;
+        border: 0px solid transparent;
+        border-top-left-radius: 0px;
+        border-top-right-radius: 0px;
+        padding-top: 10px;
+        box-shadow: 0px 0px 12px transparent;
+    }
+    article:hover{
+        top:0px;
+        left:0px;
+        display: inline-block;
+        background-color: white;
+        transition: background-color 2s;   
+    }
+    .img{
+        width: 45%;
+        border-radius: 50%;
+        margin-left: 7px;
+    }
+    .acces{
+        background-color: transparent;
+        height: 40px;
+    }
+}
